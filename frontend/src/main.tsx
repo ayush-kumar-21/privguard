@@ -3,6 +3,7 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { BrowserRouter } from 'react-router-dom'
 import { Toaster } from 'sonner'
+import { SpeedInsights } from '@vercel/speed-insights/react'
 
 import App from './App'
 import { ErrorBoundary } from './components/states/ErrorBoundary'
@@ -43,6 +44,7 @@ function Providers() {
             },
           }}
         />
+        <SpeedInsights />
       </TooltipProvider>
     </QueryClientProvider>
   )
