@@ -25,6 +25,7 @@
     "@radix-ui/react-tooltip": "^1.4.1",
     "@tanstack/react-query": "^5.105.0",
     "@tanstack/react-table": "^8.21.3",
+    "@vercel/speed-insights": "^2.1.1",
     "@xyflow/react": "^12.12.0",
     "axios": "^1.21.0",
     "class-variance-authority": "^0.7.1",
